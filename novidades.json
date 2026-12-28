@@ -1,0 +1,9 @@
+{
+ "tipo": "correcao",
+ "pt": [
+  "O jogo regista melhor o que o faz parar, para se corrigirem as paragens que restam (o registo fica só no teu computador)"
+ ],
+ "en": [
+  "The game now records in more detail what makes it freeze, so the remaining stalls can be fixed (the log stays on your computer)"
+ ]
+}
